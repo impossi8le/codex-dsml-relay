@@ -1,0 +1,12 @@
+# окружение и служебные каталоги
+.venv/
+__pycache__/
+*.pyc
+
+# секреты
+.env
+
+# рантайм моста
+logs/
+.codex-relay-history/
+*.log
